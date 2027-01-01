@@ -1,0 +1,59 @@
+{
+	"$schema": "https://openapi.vercel.sh/vercel.json",
+	"headers": [
+		{
+			"source": "/(.*)",
+			"headers": [
+				{ "key": "Cross-Origin-Opener-Policy", "value": "same-origin" },
+				{ "key": "Cross-Origin-Embedder-Policy", "value": "require-corp" },
+				{ "key": "Cross-Origin-Resource-Policy", "value": "same-origin" }
+			]
+		},
+		{
+			"source": "/",
+			"headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+		},
+		{
+			"source": "/index.html",
+			"headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+		}
+	],
+	"rewrites": [
+		{
+			"source": "/files/distros/android-25b3694716302df8.erofs",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/android-25b3694716302df8.erofs"
+		},
+		{
+			"source": "/lineage/v6/1080/light/home.kwsnap.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1080-4cpus-home.kwsnap.gz"
+		},
+		{
+			"source": "/lineage/v6/1080/light/data.kwsparse.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1080-4cpus-data.kwsparse.gz"
+		},
+		{
+			"source": "/lineage/v6/1080/light-8/home.kwsnap.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1080-8cpus-home.kwsnap.gz"
+		},
+		{
+			"source": "/lineage/v6/1080/light-8/data.kwsparse.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1080-8cpus-data.kwsparse.gz"
+		},
+		{
+			"source": "/lineage/v6/1440/light/home.kwsnap.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1440-4cpus-home.kwsnap.gz"
+		},
+		{
+			"source": "/lineage/v6/1440/light/data.kwsparse.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1440-4cpus-data.kwsparse.gz"
+		},
+		{
+			"source": "/lineage/v6/1440/light-8/home.kwsnap.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1440-8cpus-home.kwsnap.gz"
+		},
+		{
+			"source": "/lineage/v6/1440/light-8/data.kwsparse.gz",
+			"destination": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/set-1440-8cpus-data.kwsparse.gz"
+		}
+	]
+}
